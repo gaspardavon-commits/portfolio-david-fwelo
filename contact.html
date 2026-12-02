@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b2c">
+  <meta name="description" content="Contacter David Fwelo : coaching, cours de langue, soutien scolaire pour le bac, offres de stage ou d’emploi.">
+  <title>Contact · David Fwelo</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="contact.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <header class="site-header">
+    <div class="wrap navigation">
+      <a class="brand" href="index.html#accueil"><span class="brand-icon" aria-hidden="true">✳</span><span>David Fwelo</span></a>
+      <nav aria-label="Navigation principale">
+        <a href="index.html#parcours">Parcours</a>
+        <a href="index.html#competences">Compétences</a>
+        <a href="index.html#langues">Langues</a>
+        <a href="index.html#prestations">Prestations</a>
+        <a class="nav-contact" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenu">
+    <section id="contact" class="contact">
+      <div class="section wrap contact-grid">
+        <header class="section-heading">
+          <p class="kicker">Contact</p>
+          <h1 class="page-title">Parlons de<br>votre demande.</h1>
+          <p>Coaching, cours de langue, soutien scolaire pour le bac ou offre de stage et d’emploi : indiquez votre demande, vous recevrez une référence de suivi.</p>
+        </header>
+        <form id="demande" novalidate aria-describedby="form-note">
+          <p class="form-note">Tous les champs sont obligatoires, sauf le créneau. <span id="form-note">Mode aperçu : l’envoi sera actif une fois l’adresse du webhook renseignée dans config.js.</span></p>
+          <div class="form-row">
+            <label for="nom">Nom complet<input id="nom" name="nom" autocomplete="name" maxlength="120" required></label>
+            <label for="email">Adresse e-mail<input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></label>
+          </div>
+          <label for="prestation">Objet de la demande
+            <select id="prestation" name="prestation" required>
+              <option value="">Choisir un objet</option>
+              <option>Coaching</option>
+              <option>Cours de langue</option>
+              <option>Soutien scolaire - philosophie</option>
+              <option>Soutien scolaire - mathématiques</option>
+              <option>Offre de CDD</option>
+              <option>Offre de CDI</option>
+            </select>
+          </label>
+          <label for="langue" id="champ-langue" hidden>Langue souhaitée
+            <select id="langue" name="langue" disabled>
+              <option value="">Choisir une langue</option>
+              <option>Français</option><option>Anglais</option><option>Chinois</option><option>Russe</option><option>Allemand</option><option>Espagnol</option><option>Arabe</option><option>Lingala</option>
+            </select>
+          </label>
+          <label for="creneau">Créneau souhaité (heure, facultatif)<input id="creneau" name="creneau" type="time"></label>
+          <label for="message">Votre message<textarea id="message" name="message" rows="4" maxlength="2000" placeholder="Votre objectif, votre niveau et vos disponibilités…" required></textarea></label>
+          <button type="submit" class="button primary" id="envoyer" disabled>Envoyer ma demande</button>
+          <p id="retour" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><a class="brand" href="index.html#accueil"><span class="brand-icon" aria-hidden="true">✳</span>David Fwelo</a><span>David Fwelo · L2 ESDHEM</span><a href="index.html#accueil">Retour en haut</a></div></footer>
+</body>
+</html>
